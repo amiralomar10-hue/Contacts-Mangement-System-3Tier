@@ -1,0 +1,16 @@
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsConsolApp-PresentationLayer.exe.config
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsConsolApp-PresentationLayer.exe
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsConsolApp-PresentationLayer.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsBusinessLayer.dll
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsDataAccessLayer.dll
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\MyConnectionString.dll
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsBusinessLayer.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsDataAccessLayer.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\MyConnectionString.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\obj\Debug\ContactsConsolApp-PresentationLayer.csproj.AssemblyReference.cache
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\obj\Debug\ContactsConsolApp-PresentationLayer.csproj.SuggestedBindingRedirects.cache
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\obj\Debug\ContactsConsolApp-PresentationLayer.csproj.CoreCompileInputs.cache
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\obj\Debug\ContactsConsolApp-PresentationLayer.csproj.CopyComplete
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\obj\Debug\ContactsConsolApp-PresentationLayer.exe
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\obj\Debug\ContactsConsolApp-PresentationLayer.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsConsolApp-PresentationLayer\bin\Debug\ContactsDataAccessLayer.dll.config

@@ -1,0 +1,12 @@
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\bin\Debug\ContactsBusinessLayer.dll
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\bin\Debug\ContactsBusinessLayer.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\bin\Debug\ContactsDataAccessLayer.dll
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\bin\Debug\MyConnectionString.dll
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\bin\Debug\ContactsDataAccessLayer.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\bin\Debug\MyConnectionString.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.csproj.AssemblyReference.cache
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.csproj.CoreCompileInputs.cache
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.csproj.CopyComplete
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.dll
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.pdb
+C:\abo_hadhoud\Projects\ContactsConsolApp\ContactsBusinessLayer\bin\Debug\ContactsDataAccessLayer.dll.config
